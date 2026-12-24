@@ -1,0 +1,14 @@
+<!doctype html><meta charset=utf8><style>
+@font-face{font-family:I;src:url(a/inter-latin-900-normal.woff2);font-weight:900}@font-face{font-family:I;src:url(a/inter-latin-500-normal.woff2);font-weight:500}@font-face{font-family:P;src:url(a/playfair-display-latin-700-italic.woff2);font-style:italic}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;background:#111;font-family:I;position:relative}canvas{position:absolute;inset:0}
+#cap{position:absolute;left:60px;right:60px;top:1215px;text-align:center;font-weight:900;font-size:92px;line-height:1.02;color:#fff6e2;letter-spacing:-2.5px;-webkit-text-stroke:16px #11161b;paint-order:stroke fill;text-transform:uppercase}
+#cap b{color:#ffc23d}#cap i{color:#ff5a3c;font-style:normal}
+#src{position:absolute;left:64px;top:1500px;font-weight:500;font-size:25px;color:#fff6e2;background:rgba(14,18,22,.72);padding:8px 16px;border-radius:8px}
+#brand{position:absolute;left:64px;top:150px;font-weight:900;font-size:24px;letter-spacing:4px;color:#fff6e2;text-shadow:0 0 8px #000}
+#thn{position:absolute;right:64px;top:128px;font-weight:900;font-size:84px;letter-spacing:-3px;color:#ffc23d;-webkit-text-stroke:12px #11161b;paint-order:stroke fill}
+#sub{position:absolute;left:0;right:0;top:232px;text-align:center;opacity:0}#sub p{font-weight:900;font-size:50px;letter-spacing:-1px;color:#fff6e2;-webkit-text-stroke:12px #11161b;paint-order:stroke fill;margin-bottom:20px}
+#btn{position:relative;display:inline-flex;align-items:center;gap:26px;background:#ff0033;color:#fff;font-weight:900;font-size:78px;letter-spacing:-1px;padding:30px 58px;border-radius:90px;border:8px solid #fff;box-shadow:0 14px 0 #11161b,0 24px 60px rgba(0,0,0,.5)}#btn.on{background:#22282e}#bel{display:inline-block;transform-origin:50% 10%;font-size:70px}
+#cur{position:absolute;left:690px;top:176px;width:110px}#rip{position:absolute;left:640px;top:90px;width:150px;height:150px;border-radius:50%;border:10px solid #fff}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse 75% 65% at 50% 46%,transparent 55%,rgba(8,12,16,.62));pointer-events:none}#fl{position:absolute;inset:0;background:#fff3d6;opacity:0}
+</style><body><div id=vig></div><div id=brand>KRONIKA NUSANTARA</div><div id=thn></div><div id=cap></div><div id=src></div><div id=sub><p>Subscribe dulu dong, bestie!</p><div id=btn><span>SUBSCRIBE</span><i id=bel style="font-style:normal">🔔</i></div><div id=rip></div><svg id=cur viewBox="0 0 24 24"><path d="M5 2l14 11-6.2.9 3.6 6.6-3 1.6-3.5-6.7L5 20z" fill="#fff" stroke="#11161b" stroke-width="1.6" stroke-linejoin="round"/></svg></div><div id=fl></div>
+<script type=importmap>{"imports":{"three":"./node_modules/three/build/three.module.js"}}</script><script type=module src=film.js></script>
